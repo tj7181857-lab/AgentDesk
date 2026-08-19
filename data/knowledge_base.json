@@ -1,0 +1,58 @@
+[
+  {
+    "id": "KB-001",
+    "title": "VPN Connection Failure",
+    "category": "Network",
+    "tags": ["vpn", "connection", "network", "remote access", "cisco anyconnect"],
+    "content": "If VPN fails to connect: 1) Confirm internet connectivity is active. 2) Restart the VPN client application. 3) Verify username/password are correct and account is not locked. 4) Clear the VPN client cache from Settings > Advanced > Reset. 5) Check if a client update is pending and install it. 6) If on a corporate laptop, ensure the device certificate has not expired. If the issue persists after these steps, the account may need to be re-provisioned by network admin."
+  },
+  {
+    "id": "KB-002",
+    "title": "Password Reset - Domain Account",
+    "category": "Account Access",
+    "tags": ["password", "reset", "login", "account locked", "active directory"],
+    "content": "To reset a domain password: 1) Navigate to the self-service portal at password.company.com. 2) Verify identity using registered mobile OTP or security questions. 3) Set a new password meeting complexity requirements (12+ chars, upper/lower/number/symbol). 4) Allow 5-10 minutes for sync across systems. If self-service is unavailable, the account has been locked for more than 3 failed attempts and requires manual unlock by IT admin."
+  },
+  {
+    "id": "KB-003",
+    "title": "Software Installation Request",
+    "category": "Software",
+    "tags": ["install", "software", "application", "license", "request"],
+    "content": "Standard software (listed in the approved catalog) can be self-installed via Company Software Center. For non-catalog software: 1) Submit a business justification. 2) Manager approval is required for licensed tools over $50/seat. 3) Security review is mandatory for any tool handling company data. Typical turnaround is 2-3 business days after approval."
+  },
+  {
+    "id": "KB-004",
+    "title": "Laptop Running Slow / High CPU Usage",
+    "category": "Hardware",
+    "tags": ["slow", "performance", "cpu", "laptop", "lag"],
+    "content": "For performance issues: 1) Check Task Manager / Activity Monitor for processes consuming high CPU or memory. 2) Restart the machine to clear memory leaks. 3) Ensure OS and antivirus definitions are up to date. 4) Clear browser cache and disable unused startup programs. 5) If disk usage is consistently above 90%, free up space or request an SSD upgrade. Escalate to hardware team if issue persists after a fresh restart and update."
+  },
+  {
+    "id": "KB-005",
+    "title": "Email Not Syncing on Outlook",
+    "category": "Software",
+    "tags": ["email", "outlook", "sync", "exchange"],
+    "content": "1) Check internet connection. 2) Verify Outlook is in 'Connected' state (bottom status bar), not 'Disconnected' or 'Working Offline'. 3) Restart Outlook. 4) Repair the account under File > Account Settings > Repair. 5) If mailbox is near storage quota, archive old emails. If sync still fails after repair, the account may need re-authentication via SSO."
+  },
+  {
+    "id": "KB-006",
+    "title": "Printer Not Responding",
+    "category": "Hardware",
+    "tags": ["printer", "print", "offline", "queue"],
+    "content": "1) Confirm the printer is powered on and connected to the network. 2) Clear the print queue and resend the job. 3) Reinstall printer drivers from the IT software portal. 4) Ping the printer IP to confirm network reachability. If unreachable, the printer may be down for maintenance - check the facilities status page."
+  },
+  {
+    "id": "KB-007",
+    "title": "Multi-Factor Authentication (MFA) Not Working",
+    "category": "Account Access",
+    "tags": ["mfa", "2fa", "authenticator", "otp", "login"],
+    "content": "1) Ensure device time is synced correctly (auto time zone), as MFA codes are time-based. 2) Try the backup OTP method (SMS) if the authenticator app fails. 3) If the device was recently replaced, MFA needs to be re-registered via the identity portal with manager approval. This requires identity verification and cannot be self-serviced - escalate to security team."
+  },
+  {
+    "id": "KB-008",
+    "title": "Access Request to Shared Drive / SharePoint",
+    "category": "Access Management",
+    "tags": ["access", "permission", "sharepoint", "shared drive", "folder"],
+    "content": "1) Identify the resource owner from the SharePoint site settings. 2) Submit an access request with business justification through the access portal. 3) Approval SLA is typically 1 business day for standard read access, 2-3 days for write/admin access requiring security review."
+  }
+]
